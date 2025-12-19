@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>京阪神奈．旅行手冊</title>
+  <meta name="theme-color" content="#F6C1A1" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" href="icons/icon-192.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="title-wrap">
+      <div class="title">京阪神奈．旅行手冊</div>
+      <div class="subtitle">PWA 離線可用・左右滑動翻頁・日系水彩手帳感</div>
+    </div>
+</header>
+
+  <main class="viewport">
+    <div class="pager" id="pager" aria-label="行程翻頁容器"></div>
+    <div class="page-indicator" id="indicator" aria-label="頁數指示"></div>
+  </main>
+
+  <script src="app.js"></script>
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('sw.js');
+    }
+  </script>
+</body>
+</html>
